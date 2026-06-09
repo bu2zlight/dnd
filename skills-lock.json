@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "instagram-carousel": {
+      "source": "marcolang/marketing-skills",
+      "sourceType": "github",
+      "skillPath": "instagram-carousel/SKILL.md",
+      "computedHash": "cac0afb1d3549276ccfc057b648953bf329d1f07893b3724455d02e118ad8e05"
+    }
+  }
+}
